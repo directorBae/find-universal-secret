@@ -158,9 +158,16 @@ def mutate(genome, rng):
 
 
 def crossover(a, b, rng):
-    """Spacetime factor from one parent, internal factors from the other."""
-    child = (a[0],) + tuple(b[1:]) if len(b) > 1 else (a[0],) + tuple(rng.sample(list(a[1:]), len(a) - 1))
-    return child[:3]
+    """Spacetime factor from one parent; internal factors drawn from the *union* of both
+    parents' internal factors (at most 2).
+
+    Re-verification v2 (2026-11-28): v1 copied all internal factors from a single parent,
+    so building blocks held by different parents (e.g. one with an so(3) factor, one with
+    a G2 factor) could never be combined; all v1 seeds stalled at 5/6.
+    """
+    pool = list(dict.fromkeys(list(a[1:]) + list(b[1:])))  # dedupe, keep order
+    rng.shuffle(pool)
+    return (a[0],) + tuple(pool[:2])
 
 
 def run_ea(seed=0, pop_size=24, generations=25, cache=None, log=print, state_path=None):

@@ -1,0 +1,308 @@
+{
+  "settings": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "generations": 25,
+    "pop": 24
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "best_fitness": 4.999875,
+      "best_genome": [
+        "[2|flexible+right_alternative]",
+        "[4|associative+composition,q=0]"
+      ],
+      "history": [
+        3.99996875,
+        3.99996875,
+        3.99996875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875
+      ]
+    },
+    {
+      "seed": 1,
+      "best_fitness": 5.999,
+      "best_genome": [
+        "[2|alternative+commutative+composition,q=0]",
+        "[8|composition+flexible,q=0]",
+        "[4|composition,q=0]"
+      ],
+      "history": [
+        3.99996875,
+        3.99996875,
+        3.99996875,
+        4.999625,
+        4.99975,
+        4.99975,
+        4.999875,
+        4.999875,
+        4.999875,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999
+      ]
+    },
+    {
+      "seed": 2,
+      "best_fitness": 5.999,
+      "best_genome": [
+        "[2|commutative+composition,q=0]",
+        "[4|alternative+composition+left_alternative+right_alternative,q=0]",
+        "[8|composition,q=0]"
+      ],
+      "history": [
+        3.99996875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        4.999875,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999,
+        5.999
+      ]
+    }
+  ],
+  "audit": [
+    {
+      "seed": 0,
+      "factors": [
+        {
+          "gene": "[2|flexible+right_alternative]",
+          "label": "C",
+          "reverified": true,
+          "features_reproduced": true,
+          "features": {
+            "dim": 2,
+            "herm2_signature": [
+              1,
+              3
+            ],
+            "complex_centre": true,
+            "su3": false,
+            "su2": false,
+            "der_dim": 0
+          }
+        },
+        {
+          "gene": "[4|associative+composition,q=0]",
+          "label": "H",
+          "reverified": true,
+          "features_reproduced": true,
+          "features": {
+            "dim": 4,
+            "herm2_signature": [
+              1,
+              5
+            ],
+            "complex_centre": false,
+            "su3": false,
+            "su2": true,
+            "der_dim": 3
+          }
+        }
+      ],
+      "observables": {
+        "OBS-1_3+1_lorentzian": true,
+        "OBS-2_weyl_spinor_4": true,
+        "OBS-3_two_polarisations": true,
+        "OBS-4_complex_QM": true,
+        "OBS-5_su3": false,
+        "OBS-6_su2": true
+      }
+    },
+    {
+      "seed": 1,
+      "factors": [
+        {
+          "gene": "[2|alternative+commutative+composition,q=0]",
+          "label": "C",
+          "reverified": true,
+          "features_reproduced": true,
+          "features": {
+            "dim": 2,
+            "herm2_signature": [
+              1,
+              3
+            ],
+            "complex_centre": true,
+            "su3": false,
+            "su2": false,
+            "der_dim": 0
+          }
+        },
+        {
+          "gene": "[8|composition+flexible,q=0]",
+          "label": "O",
+          "reverified": true,
+          "features_reproduced": true,
+          "features": {
+            "dim": 8,
+            "herm2_signature": [
+              1,
+              9
+            ],
+            "complex_centre": false,
+            "su3": true,
+            "su2": false,
+            "der_dim": 14
+          }
+        },
+        {
+          "gene": "[4|composition,q=0]",
+          "label": "H",
+          "reverified": true,
+          "features_reproduced": true,
+          "features": {
+            "dim": 4,
+            "herm2_signature": [
+              1,
+              5
+            ],
+            "complex_centre": false,
+            "su3": false,
+            "su2": true,
+            "der_dim": 3
+          }
+        }
+      ],
+      "observables": {
+        "OBS-1_3+1_lorentzian": true,
+        "OBS-2_weyl_spinor_4": true,
+        "OBS-3_two_polarisations": true,
+        "OBS-4_complex_QM": true,
+        "OBS-5_su3": true,
+        "OBS-6_su2": true
+      }
+    },
+    {
+      "seed": 2,
+      "factors": [
+        {
+          "gene": "[2|commutative+composition,q=0]",
+          "label": "C",
+          "reverified": true,
+          "features_reproduced": true,
+          "features": {
+            "dim": 2,
+            "herm2_signature": [
+              1,
+              3
+            ],
+            "complex_centre": true,
+            "su3": false,
+            "su2": false,
+            "der_dim": 0
+          }
+        },
+        {
+          "gene": "[4|alternative+composition+left_alternative+right_alternative,q=0]",
+          "label": "H",
+          "reverified": true,
+          "features_reproduced": true,
+          "features": {
+            "dim": 4,
+            "herm2_signature": [
+              1,
+              5
+            ],
+            "complex_centre": false,
+            "su3": false,
+            "su2": true,
+            "der_dim": 3
+          }
+        },
+        {
+          "gene": "[8|composition,q=0]",
+          "label": "O",
+          "reverified": true,
+          "features_reproduced": true,
+          "features": {
+            "dim": 8,
+            "herm2_signature": [
+              1,
+              9
+            ],
+            "complex_centre": false,
+            "su3": true,
+            "su2": false,
+            "der_dim": 14
+          }
+        }
+      ],
+      "observables": {
+        "OBS-1_3+1_lorentzian": true,
+        "OBS-2_weyl_spinor_4": true,
+        "OBS-3_two_polarisations": true,
+        "OBS-4_complex_QM": true,
+        "OBS-5_su3": true,
+        "OBS-6_su2": true
+      }
+    }
+  ],
+  "novel_candidates": [],
+  "verdict": {
+    "E1_dictionary_controls": "see tests/test_observe.py (8 passed before the run)",
+    "E2_reproducible": true,
+    "E3_all_factors_audited": true,
+    "discovery": false,
+    "top_fitness": 5.999,
+    "prediction_confirmed_dixon": true
+  },
+  "factors_evaluated": 658,
+  "seconds": 467.5698628425598
+}

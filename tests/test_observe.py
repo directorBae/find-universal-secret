@@ -43,3 +43,13 @@ def test_herm2_signatures():
 
 def test_occam_prefers_smaller():
     assert fitness([F["C"], F["H"], F["O"]]) > fitness([F["C"], F["H"], F["O"], F["H"]])
+
+
+def test_crossover_combines_internal_factors_from_both_parents():
+    """Regression for the v1 defect: (C; H) x (C; O) must be able to yield (C; H, O)."""
+    import random
+    from algebra_search.evolve import Gene, crossover
+    c, h, o = (Gene(n, frozenset({"composition"})) for n in (2, 4, 8))
+    rng = random.Random(0)
+    children = {frozenset(crossover((c, h), (c, o), rng)[1:]) for _ in range(20)}
+    assert frozenset({h, o}) in children

@@ -1,0 +1,106 @@
+Claude proposals (seed population):
+  [2|composition,q=0]: normed division in dim 2: candidate complex structure / spacetime
+  [2|composition,q=1]: split norm in dim 2: boosts instead of rotations
+  [4|composition,q=0]: normed dim 4: rotation group so(3) as internal symmetry
+  [4|composition,q=2]: split dim 4 (M2(R)): Lorentzian-like internal norm
+  [8|composition,q=0]: normed dim 8: exceptional symmetry G2 > su(3)
+  [8|composition,q=4]: split octonions: non-compact G2
+  [4|associative]: associativity alone in dim 4: H, M2(R), sums...
+  [8|alternative]: alternativity without a norm in dim 8
+  [4|commutative+flexible]: commutative + flexible (Jordan-like)
+  [3|left_alternative]: odd dimension with a weak law: does anything survive?
+  [6|flexible]: dim 6 flexible: outside the Hurwitz dims
+  [1|none]: the reals: trivial factor
+threads=4, priority=below-normal, checkpoints in results\phase6_ckpt
+  seed 0 gen  0  best 4.0000  [2|composition,q=0]
+  seed 0 gen  1  best 4.0000  [2|composition,q=0]
+  seed 0 gen  2  best 4.0000  [2|composition,q=0]
+  seed 0 gen  3  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen  4  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen  5  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen  6  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen  7  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen  8  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen  9  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen 10  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen 11  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen 12  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen 13  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen 14  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen 15  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen 16  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen 17  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen 18  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen 19  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen 20  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen 21  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen 22  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen 23  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+  seed 0 gen 24  best 4.9999  [2|flexible+right_alternative] x [4|associative+composition,q=0]
+seed 0 done: 4.9999 ['[2|flexible+right_alternative]', '[4|associative+composition,q=0]']  (163s)
+  seed 1 gen  0  best 4.0000  [2|composition,q=0]
+  seed 1 gen  1  best 4.0000  [2|composition,q=0]
+  seed 1 gen  2  best 4.0000  [2|composition,q=0]
+  seed 1 gen  3  best 4.9996  [2|commutative+composition+right_alternative,q=0] x [4|composition,q=0] x [3|none]
+  seed 1 gen  4  best 4.9997  [2|commutative+composition+right_alternative,q=0] x [2|commutative] x [4|composition,q=0]
+  seed 1 gen  5  best 4.9997  [2|commutative+composition+right_alternative,q=0] x [2|commutative] x [4|composition,q=0]
+  seed 1 gen  6  best 4.9999  [2|alternative+commutative+composition+right_alternative,q=0] x [4|composition,q=0]
+  seed 1 gen  7  best 4.9999  [2|alternative+commutative+composition+right_alternative,q=0] x [4|composition,q=0]
+  seed 1 gen  8  best 4.9999  [2|alternative+commutative+composition+right_alternative,q=0] x [4|composition,q=0]
+  seed 1 gen  9  best 5.9990  [2|alternative+commutative+composition,q=0] x [8|composition+flexible,q=0] x [4|composition,q=0]
+  seed 1 gen 10  best 5.9990  [2|alternative+commutative+composition,q=0] x [8|composition+flexible,q=0] x [4|composition,q=0]
+  seed 1 gen 11  best 5.9990  [2|alternative+commutative+composition,q=0] x [8|composition+flexible,q=0] x [4|composition,q=0]
+  seed 1 gen 12  best 5.9990  [2|alternative+commutative+composition,q=0] x [8|composition+flexible,q=0] x [4|composition,q=0]
+  seed 1 gen 13  best 5.9990  [2|alternative+commutative+composition,q=0] x [8|composition+flexible,q=0] x [4|composition,q=0]
+  seed 1 gen 14  best 5.9990  [2|alternative+commutative+composition,q=0] x [8|composition+flexible,q=0] x [4|composition,q=0]
+  seed 1 gen 15  best 5.9990  [2|alternative+commutative+composition,q=0] x [8|composition+flexible,q=0] x [4|composition,q=0]
+  seed 1 gen 16  best 5.9990  [2|alternative+commutative+composition,q=0] x [8|composition+flexible,q=0] x [4|composition,q=0]
+  seed 1 gen 17  best 5.9990  [2|alternative+commutative+composition,q=0] x [8|composition+flexible,q=0] x [4|composition,q=0]
+  seed 1 gen 18  best 5.9990  [2|alternative+commutative+composition,q=0] x [8|composition+flexible,q=0] x [4|composition,q=0]
+  seed 1 gen 19  best 5.9990  [2|alternative+commutative+composition,q=0] x [8|composition+flexible,q=0] x [4|composition,q=0]
+  seed 1 gen 20  best 5.9990  [2|alternative+commutative+composition,q=0] x [8|composition+flexible,q=0] x [4|composition,q=0]
+  seed 1 gen 21  best 5.9990  [2|alternative+commutative+composition,q=0] x [8|composition+flexible,q=0] x [4|composition,q=0]
+  seed 1 gen 22  best 5.9990  [2|alternative+commutative+composition,q=0] x [8|composition+flexible,q=0] x [4|composition,q=0]
+  seed 1 gen 23  best 5.9990  [2|alternative+commutative+composition,q=0] x [8|composition+flexible,q=0] x [4|composition,q=0]
+  seed 1 gen 24  best 5.9990  [2|alternative+commutative+composition,q=0] x [8|composition+flexible,q=0] x [4|composition,q=0]
+seed 1 done: 5.9990 ['[2|alternative+commutative+composition,q=0]', '[8|composition+flexible,q=0]', '[4|composition,q=0]']  (295s)
+  seed 2 gen  0  best 4.0000  [2|composition,q=0]
+  seed 2 gen  1  best 4.9999  [2|composition,q=0] x [4|alternative+composition+left_alternative,q=0]
+  seed 2 gen  2  best 4.9999  [2|composition,q=0] x [4|alternative+composition+left_alternative,q=0]
+  seed 2 gen  3  best 4.9999  [2|composition,q=0] x [4|alternative+composition+left_alternative,q=0]
+  seed 2 gen  4  best 4.9999  [2|composition,q=0] x [4|alternative+composition+left_alternative,q=0]
+  seed 2 gen  5  best 4.9999  [2|composition,q=0] x [4|alternative+composition+left_alternative,q=0]
+  seed 2 gen  6  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen  7  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen  8  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen  9  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen 10  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen 11  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen 12  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen 13  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen 14  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen 15  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen 16  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen 17  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen 18  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen 19  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen 20  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen 21  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen 22  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen 23  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+  seed 2 gen 24  best 5.9990  [2|commutative+composition,q=0] x [4|alternative+composition+left_alternative+right_alternative,q=0] x [8|composition,q=0]
+seed 2 done: 5.9990 ['[2|commutative+composition,q=0]', '[4|alternative+composition+left_alternative+right_alternative,q=0]', '[8|composition,q=0]']  (464s)
+audit seed 0: [('[2|flexible+right_alternative]', 'C', True), ('[4|associative+composition,q=0]', 'H', True)]
+   observables: {'OBS-1_3+1_lorentzian': True, 'OBS-2_weyl_spinor_4': True, 'OBS-3_two_polarisations': np.True_, 'OBS-4_complex_QM': True, 'OBS-5_su3': False, 'OBS-6_su2': True}
+audit seed 1: [('[2|alternative+commutative+composition,q=0]', 'C', True), ('[8|composition+flexible,q=0]', 'O', True), ('[4|composition,q=0]', 'H', True)]
+   observables: {'OBS-1_3+1_lorentzian': True, 'OBS-2_weyl_spinor_4': True, 'OBS-3_two_polarisations': np.True_, 'OBS-4_complex_QM': True, 'OBS-5_su3': True, 'OBS-6_su2': True}
+audit seed 2: [('[2|commutative+composition,q=0]', 'C', True), ('[4|alternative+composition+left_alternative+right_alternative,q=0]', 'H', True), ('[8|composition,q=0]', 'O', True)]
+   observables: {'OBS-1_3+1_lorentzian': True, 'OBS-2_weyl_spinor_4': True, 'OBS-3_two_polarisations': np.True_, 'OBS-4_complex_QM': True, 'OBS-5_su3': True, 'OBS-6_su2': True}
+VERDICT: {
+ "E1_dictionary_controls": "see tests/test_observe.py (8 passed before the run)",
+ "E2_reproducible": true,
+ "E3_all_factors_audited": true,
+ "discovery": false,
+ "top_fitness": 5.999,
+ "prediction_confirmed_dixon": true
+}

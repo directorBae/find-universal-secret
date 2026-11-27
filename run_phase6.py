@@ -7,6 +7,8 @@ priority, and every generation is checkpointed to results/phase6_ckpt/ so a run 
 import os
 
 THREADS = os.environ.get("PHASE6_THREADS", "4")
+TAG = os.environ.get("PHASE6_TAG", "")          # e.g. "v2": separate log/state/results per run version
+SUFFIX = f"_{TAG}" if TAG else ""
 for var in ("OMP_NUM_THREADS", "MKL_NUM_THREADS", "OPENBLAS_NUM_THREADS"):
     os.environ.setdefault(var, THREADS)
 
@@ -69,7 +71,7 @@ def main():
     t0 = time.time()
     ck = pathlib.Path("results/phase6_ckpt")
     ck.mkdir(parents=True, exist_ok=True)
-    logf = open("results/phase6_log.txt", "a", encoding="utf-8")
+    logf = open(f"results/phase6_log{SUFFIX}.txt", "a", encoding="utf-8")
 
     def log(*a):
         s = " ".join(map(str, a))
@@ -85,7 +87,7 @@ def main():
     runs = []
     for s in SEEDS:
         best, hist = run_ea(seed=s, pop_size=POP, generations=GENERATIONS, cache=cache, log=log,
-                            state_path=ck / f"ea_seed{s}.pkl")
+                            state_path=ck / f"ea_seed{s}{SUFFIX}.pkl")
         runs.append({"seed": s, "best_fitness": best[0], "best_genome": [str(g) for g in best[1]],
                      "history": hist, "_genome": best[1]})
         log(f"seed {s} done: {best[0]:.4f} {[str(g) for g in best[1]]}  ({time.time() - t0:.0f}s)")
@@ -126,7 +128,7 @@ def main():
            "runs": runs, "audit": audit, "novel_candidates": novel, "verdict": verdict,
            "factors_evaluated": len(cache.store), "seconds": time.time() - t0}
     log("VERDICT:", json.dumps(verdict, indent=1))
-    pathlib.Path("results/phase6_results.json").write_text(
+    pathlib.Path(f"results/phase6_results{SUFFIX}.json").write_text(
         json.dumps(out, indent=2, default=lambda o: o.item() if hasattr(o, "item") else str(o)), encoding="utf-8")
 
 
