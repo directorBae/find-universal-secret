@@ -1,0 +1,23 @@
+Claude proposals (seed population):
+  [2|composition,q=0]: normed division in dim 2: candidate complex structure / spacetime
+  [2|composition,q=1]: split norm in dim 2: boosts instead of rotations
+  [4|composition,q=0]: normed dim 4: rotation group so(3) as internal symmetry
+  [4|composition,q=2]: split dim 4 (M2(R)): Lorentzian-like internal norm
+  [8|composition,q=0]: normed dim 8: exceptional symmetry G2 > su(3)
+  [8|composition,q=4]: split octonions: non-compact G2
+  [4|associative]: associativity alone in dim 4: H, M2(R), sums...
+  [8|alternative]: alternativity without a norm in dim 8
+  [4|commutative+flexible]: commutative + flexible (Jordan-like)
+  [3|left_alternative]: odd dimension with a weak law: does anything survive?
+  [6|flexible]: dim 6 flexible: outside the Hurwitz dims
+  [1|none]: the reals: trivial factor
+  seed 0 gen  0  best 4.0000  [2|composition,q=0]
+  seed 0 gen  1  best 4.0000  [2|composition,q=0]
+  seed 0 gen  2  best 4.0000  [2|composition,q=0]
+  seed 0 gen  3  best 4.0000  [2|composition,q=0]
+  seed 0 gen  4  best 4.0000  [2|composition,q=0]
+  seed 0 gen  5  best 4.0000  [2|composition,q=0]
+  seed 0 gen  6  best 4.0000  [2|composition,q=0]
+  seed 0 gen  7  best 4.0000  [2|composition,q=0]
+  seed 0 gen  8  best 4.0000  [2|composition,q=0]
+  seed 0 gen  9  best 4.0000  [2|composition,q=0]

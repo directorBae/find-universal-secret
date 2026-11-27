@@ -1,0 +1,12 @@
+# private: raw ChatGPT conversation (summary is docs/origin.md)
+docs/source_conversation.md
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# phase 6 runtime artefacts (checkpoints are regenerated; stdout duplicates the log)
+results/phase6_ckpt/
+results/phase6_stdout.txt
+*.tmp

@@ -1,0 +1,404 @@
+{
+  "closure": {
+    "0": 1,
+    "1": 2,
+    "2": 4,
+    "3": 8,
+    "4": 16,
+    "5": 32,
+    "6": 64,
+    "7": 128,
+    "8": 256
+  },
+  "bott": [
+    {
+      "p": 0,
+      "q": 0,
+      "classified": "M1(R)",
+      "textbook": "M1(R)",
+      "match": true
+    },
+    {
+      "p": 1,
+      "q": 0,
+      "classified": "M1(R)+M1(R)",
+      "textbook": "M1(R)+M1(R)",
+      "match": true
+    },
+    {
+      "p": 0,
+      "q": 1,
+      "classified": "M1(C)",
+      "textbook": "M1(C)",
+      "match": true
+    },
+    {
+      "p": 2,
+      "q": 0,
+      "classified": "M2(R)",
+      "textbook": "M2(R)",
+      "match": true
+    },
+    {
+      "p": 1,
+      "q": 1,
+      "classified": "M2(R)",
+      "textbook": "M2(R)",
+      "match": true
+    },
+    {
+      "p": 0,
+      "q": 2,
+      "classified": "M1(H)",
+      "textbook": "M1(H)",
+      "match": true
+    },
+    {
+      "p": 3,
+      "q": 0,
+      "classified": "M2(C)",
+      "textbook": "M2(C)",
+      "match": true
+    },
+    {
+      "p": 2,
+      "q": 1,
+      "classified": "M2(R)+M2(R)",
+      "textbook": "M2(R)+M2(R)",
+      "match": true
+    },
+    {
+      "p": 1,
+      "q": 2,
+      "classified": "M2(C)",
+      "textbook": "M2(C)",
+      "match": true
+    },
+    {
+      "p": 0,
+      "q": 3,
+      "classified": "M1(H)+M1(H)",
+      "textbook": "M1(H)+M1(H)",
+      "match": true
+    },
+    {
+      "p": 4,
+      "q": 0,
+      "classified": "M2(H)",
+      "textbook": "M2(H)",
+      "match": true
+    },
+    {
+      "p": 3,
+      "q": 1,
+      "classified": "M4(R)",
+      "textbook": "M4(R)",
+      "match": true
+    },
+    {
+      "p": 2,
+      "q": 2,
+      "classified": "M4(R)",
+      "textbook": "M4(R)",
+      "match": true
+    },
+    {
+      "p": 1,
+      "q": 3,
+      "classified": "M2(H)",
+      "textbook": "M2(H)",
+      "match": true
+    },
+    {
+      "p": 0,
+      "q": 4,
+      "classified": "M2(H)",
+      "textbook": "M2(H)",
+      "match": true
+    },
+    {
+      "p": 5,
+      "q": 0,
+      "classified": "M2(H)+M2(H)",
+      "textbook": "M2(H)+M2(H)",
+      "match": true
+    },
+    {
+      "p": 4,
+      "q": 1,
+      "classified": "M4(C)",
+      "textbook": "M4(C)",
+      "match": true
+    },
+    {
+      "p": 3,
+      "q": 2,
+      "classified": "M4(R)+M4(R)",
+      "textbook": "M4(R)+M4(R)",
+      "match": true
+    },
+    {
+      "p": 2,
+      "q": 3,
+      "classified": "M4(C)",
+      "textbook": "M4(C)",
+      "match": true
+    },
+    {
+      "p": 1,
+      "q": 4,
+      "classified": "M2(H)+M2(H)",
+      "textbook": "M2(H)+M2(H)",
+      "match": true
+    },
+    {
+      "p": 0,
+      "q": 5,
+      "classified": "M4(C)",
+      "textbook": "M4(C)",
+      "match": true
+    },
+    {
+      "p": 6,
+      "q": 0,
+      "classified": "M4(H)",
+      "textbook": "M4(H)",
+      "match": true
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "classified": "M4(H)",
+      "textbook": "M4(H)",
+      "match": true
+    },
+    {
+      "p": 4,
+      "q": 2,
+      "classified": "M8(R)",
+      "textbook": "M8(R)",
+      "match": true
+    },
+    {
+      "p": 3,
+      "q": 3,
+      "classified": "M8(R)",
+      "textbook": "M8(R)",
+      "match": true
+    },
+    {
+      "p": 2,
+      "q": 4,
+      "classified": "M4(H)",
+      "textbook": "M4(H)",
+      "match": true
+    },
+    {
+      "p": 1,
+      "q": 5,
+      "classified": "M4(H)",
+      "textbook": "M4(H)",
+      "match": true
+    },
+    {
+      "p": 0,
+      "q": 6,
+      "classified": "M8(R)",
+      "textbook": "M8(R)",
+      "match": true
+    },
+    {
+      "p": 7,
+      "q": 0,
+      "classified": "M8(C)",
+      "textbook": "M8(C)",
+      "match": true
+    },
+    {
+      "p": 6,
+      "q": 1,
+      "classified": "M4(H)+M4(H)",
+      "textbook": "M4(H)+M4(H)",
+      "match": true
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "classified": "M8(C)",
+      "textbook": "M8(C)",
+      "match": true
+    },
+    {
+      "p": 4,
+      "q": 3,
+      "classified": "M8(R)+M8(R)",
+      "textbook": "M8(R)+M8(R)",
+      "match": true
+    },
+    {
+      "p": 3,
+      "q": 4,
+      "classified": "M8(C)",
+      "textbook": "M8(C)",
+      "match": true
+    },
+    {
+      "p": 2,
+      "q": 5,
+      "classified": "M4(H)+M4(H)",
+      "textbook": "M4(H)+M4(H)",
+      "match": true
+    },
+    {
+      "p": 1,
+      "q": 6,
+      "classified": "M8(C)",
+      "textbook": "M8(C)",
+      "match": true
+    },
+    {
+      "p": 0,
+      "q": 7,
+      "classified": "M8(R)+M8(R)",
+      "textbook": "M8(R)+M8(R)",
+      "match": true
+    },
+    {
+      "p": 8,
+      "q": 0,
+      "classified": "M16(R)",
+      "textbook": "M16(R)",
+      "match": true
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "classified": "M8(H)",
+      "textbook": "M8(H)",
+      "match": true
+    },
+    {
+      "p": 6,
+      "q": 2,
+      "classified": "M8(H)",
+      "textbook": "M8(H)",
+      "match": true
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "classified": "M16(R)",
+      "textbook": "M16(R)",
+      "match": true
+    },
+    {
+      "p": 4,
+      "q": 4,
+      "classified": "M16(R)",
+      "textbook": "M16(R)",
+      "match": true
+    },
+    {
+      "p": 3,
+      "q": 5,
+      "classified": "M8(H)",
+      "textbook": "M8(H)",
+      "match": true
+    },
+    {
+      "p": 2,
+      "q": 6,
+      "classified": "M8(H)",
+      "textbook": "M8(H)",
+      "match": true
+    },
+    {
+      "p": 1,
+      "q": 7,
+      "classified": "M16(R)",
+      "textbook": "M16(R)",
+      "match": true
+    },
+    {
+      "p": 0,
+      "q": 8,
+      "classified": "M16(R)",
+      "textbook": "M16(R)",
+      "match": true
+    }
+  ],
+  "reps": [
+    {
+      "p": 1,
+      "q": 0,
+      "found_k": 1,
+      "expected_k": 1
+    },
+    {
+      "p": 0,
+      "q": 1,
+      "found_k": 2,
+      "expected_k": 2
+    },
+    {
+      "p": 2,
+      "q": 0,
+      "found_k": 2,
+      "expected_k": 2
+    },
+    {
+      "p": 1,
+      "q": 1,
+      "found_k": 2,
+      "expected_k": 2
+    },
+    {
+      "p": 0,
+      "q": 2,
+      "found_k": 4,
+      "expected_k": 4
+    },
+    {
+      "p": 3,
+      "q": 0,
+      "found_k": 4,
+      "expected_k": 4
+    },
+    {
+      "p": 0,
+      "q": 3,
+      "found_k": 4,
+      "expected_k": 4
+    },
+    {
+      "p": 3,
+      "q": 1,
+      "found_k": 4,
+      "expected_k": 4
+    },
+    {
+      "p": 1,
+      "q": 3,
+      "found_k": 8,
+      "expected_k": 8
+    }
+  ],
+  "even": {
+    "Cl+(2,0)": "M1(C)",
+    "Cl+(3,0)": "M1(H)",
+    "Cl+(1,3)": "M2(C)",
+    "Cl+(3,1)": "M2(C)"
+  },
+  "bivectors": {
+    "(2,0)": -1.0,
+    "(1,1)": 1.0
+  },
+  "verdict": {
+    "closure_is_2^n": true,
+    "bott_table_all_match": true,
+    "even_subalgebras": true,
+    "rotation_vs_boost": true,
+    "min_reps_match": true,
+    "PASS": true
+  }
+}

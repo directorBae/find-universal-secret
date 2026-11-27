@@ -1,0 +1,29 @@
+closure dims: {0: 1, 1: 2, 2: 4, 3: 8, 4: 16, 5: 32, 6: 64, 7: 128, 8: 256}
+n=0 classified (0s)
+n=1 classified (0s)
+n=2 classified (0s)
+n=3 classified (0s)
+n=4 classified (0s)
+n=5 classified (0s)
+n=6 classified (0s)
+n=7 classified (1s)
+n=8 classified (23s)
+min real rep Cl(1,0): found 1, expected 1
+min real rep Cl(0,1): found 2, expected 2
+min real rep Cl(2,0): found 2, expected 2
+min real rep Cl(1,1): found 2, expected 2
+min real rep Cl(0,2): found 4, expected 4
+min real rep Cl(3,0): found 4, expected 4
+min real rep Cl(0,3): found 4, expected 4
+min real rep Cl(3,1): found 4, expected 4
+min real rep Cl(1,3): found 8, expected 8
+bott matches: 45 / 45
+even: {'Cl+(2,0)': 'M1(C)', 'Cl+(3,0)': 'M1(H)', 'Cl+(1,3)': 'M2(C)', 'Cl+(3,1)': 'M2(C)'}
+VERDICT: {
+ "closure_is_2^n": true,
+ "bott_table_all_match": true,
+ "even_subalgebras": true,
+ "rotation_vs_boost": true,
+ "min_reps_match": true,
+ "PASS": true
+}

@@ -1,0 +1,59 @@
+# 대수 구조로부터 차원 발견하기
+
+> 공간의 차원과 기하학적 성질을 전제하지 않고, 대수적 연산과 원소 사이의 관계만으로 도출할 수 있는가? AI나 탐색으로 그런 구조를 찾을 수 있는가?
+
+출발점: ChatGPT 대화 "허수의 90도 회전" (요약: `docs/origin.md`)
+
+## 현재 상태
+
+| 단계 | 목표 | 상태 |
+|---|---|---|
+| 선행연구 | 인용 검증, AI 대수 발견, 차원 창발 연구 정리 | 완료: `reports/AI 대수 구조 차원 창발 선행연구.md` |
+| 로드맵 | 전체 PoC 계획과 실행 루프 규칙 | `docs/poc_roadmap.md` |
+| Phase 1 | 합성 법칙 → 차원 {1,2,4,8}과 R, C, H, O 재발견 | ✅ PASS · `results/phase1_report.md` |
+| Phase 1b | 노름 없이 영인자 없음만 → {1,2,4,8}, 대수에서 so(3)·G₂ 판독 | ✅ PASS (재검증 3회) · `results/phase1b_report.md` |
+| Phase 2 | v² = Q(v) → 2ⁿ, Bott 표 45/45, 최소 스피너 차원 | ✅ PASS · `results/phase2_report.md` |
+| Phase 3 | 좌표 없는 차원 추정 (격자, 퍼지 구, 인과집합, 라벨 섞은 얽힘) | ✅ PASS · `results/phase3_report.md` |
+| Phase 4 | 회전 vs 부스트, so(1,3), 3+1 필터 | ✅ PASS · `results/phase4_report.md` |
+| Phase 5 | 실수 vs 복소 QM (6√2), 디랙 4성분, E² = p² + m² | ✅ PASS (재검증 1회) · `results/phase5_report.md` |
+| Phase 6 | 진화 탐색 + 물리적 관측 기준 (법칙 제안: Claude) | 실행 중 · 기준 `docs/phase6_criteria.md` |
+
+**Phase 1 결과 요약.** 차원 n을 1부터 9까지 돌리면서 실수 계수 곱셈표를 맹목적으로 탐색했습니다. 합성 법칙 |xy| = |x||y|를 요구하면 정확히 **1, 2, 4, 8차원에서만** 해가 나왔고, 각각 R, C, H, O로 판정됐습니다(후르비츠 정리 재현). 결합법칙·교대법칙은 요구하지 않았는데도 저절로 성립했습니다. 단위 원소를 곱하는 것이 회전이라는 성질도 측정으로 확인했습니다.
+
+## 구조
+
+```
+algebra_search/
+  core.py       구조 상수 텐서, 법칙(교환/결합/교대/합성)의 정확한 잔차
+  search.py     무작위 재시작 + L-BFGS 맹목 탐색
+  classify.py   기저 불변 성질 측정, R/C/H/O 동형 판정, 회전각 측정
+  symbolic.py   2차원 단위 대수의 정확한 분류 (SymPy)
+  division.py   영인자 탐지(쌍 L-BFGS + SVD 연마), 나눗셈 대수 탐색
+  symmetry.py   미분 대수 Der(A), 킬링 형식, 계수, 켤레 작용
+  clifford.py   v² = Q(v)로부터 클리퍼드 대수, 닫힘 차원 측정
+  structure.py  중심 + 트레이스 형식 부호수로 M_m(R/C/H) 판정
+  reps.py       최소 실수 표현 탐색
+  dimension.py  하우스도르프/스펙트럼/Weyl/열 트레이스/Myrheim–Meyer 추정기
+  benchmarks.py 격자, 퍼지 구, 인과집합, 자유 페르미온 상호정보 그래프
+  spacetime.py  이중벡터 분류, so(p,q) 판독, 로터, 3+1 필터
+  physics.py    Renou 게임, 복소 감마 행렬 탐색, 디랙 분산
+  laws.py       Phase 6 법칙 라이브러리, 부호 있는 합성, 분할 케일리–딕슨
+  observe.py    관측 사전: 대수 → 3+1 시공간, 스피너, 편광, 복소 QM, SU(3), SU(2)
+  evolve.py     진화 탐색 (중간 저장·재개 지원)
+run_phase*.py   각 Phase 실행 + 사전 기준 판정 → results/phase*_results.json
+tests/          pytest
+research_notes/ 선행연구 원노트
+reports/        선행연구 보고서
+```
+
+## 실행
+
+```bash
+python -m pytest -q tests
+python -m algebra_search.symbolic
+python run_phase1.py --max-n 9
+python run_phase1b.py; python run_phase2.py; python run_phase3.py; python run_phase4.py; python run_phase5.py
+python run_phase6.py   # 기본 4스레드·낮은 우선순위, results/phase6_ckpt/에서 이어서 실행
+```
+
+필요 패키지: Python 3.11, `pip install -r requirements.txt` (numpy, scipy, sympy, torch CPU, networkx, pytest).

@@ -1,0 +1,156 @@
+{
+  "division_search": [
+    {
+      "n": 1,
+      "solved": true,
+      "best_score": 1.0,
+      "restarts": 1,
+      "profile": {
+        "commutative": true,
+        "associative": true,
+        "alternative": true,
+        "composition": true
+      }
+    },
+    {
+      "n": 2,
+      "solved": true,
+      "best_score": 0.9997294783225963,
+      "restarts": 1,
+      "profile": {
+        "commutative": true,
+        "associative": true,
+        "alternative": true,
+        "composition": false
+      }
+    },
+    {
+      "n": 3,
+      "solved": false,
+      "best_score": 2.220446049250313e-16,
+      "restarts": 6
+    },
+    {
+      "n": 4,
+      "solved": true,
+      "best_score": 0.9989343822525578,
+      "restarts": 1,
+      "profile": {
+        "commutative": false,
+        "associative": false,
+        "alternative": false,
+        "composition": false
+      }
+    },
+    {
+      "n": 5,
+      "solved": false,
+      "best_score": 2.220446049250313e-16,
+      "restarts": 6
+    },
+    {
+      "n": 6,
+      "solved": false,
+      "best_score": 5.551115123125783e-16,
+      "restarts": 6
+    },
+    {
+      "n": 7,
+      "solved": false,
+      "best_score": 3.3306690738754696e-16,
+      "restarts": 6
+    },
+    {
+      "n": 8,
+      "solved": true,
+      "best_score": 0.9963101190677878,
+      "restarts": 1,
+      "profile": {
+        "commutative": false,
+        "associative": false,
+        "alternative": false,
+        "composition": false
+      }
+    },
+    {
+      "n": 9,
+      "solved": false,
+      "best_score": 4.440892098500626e-16,
+      "restarts": 6
+    }
+  ],
+  "symmetry_of_division_solutions": {
+    "1": {
+      "der_dim": 0,
+      "ambiguous": false
+    },
+    "2": {
+      "der_dim": 0,
+      "ambiguous": false
+    },
+    "4": {
+      "der_dim": 0,
+      "ambiguous": true
+    },
+    "8": {
+      "der_dim": 0,
+      "ambiguous": false
+    }
+  },
+  "symmetry_of_phase1_composition_solutions": {
+    "1": {
+      "der_dim": 0,
+      "ambiguous": false
+    },
+    "2": {
+      "der_dim": 0,
+      "ambiguous": false
+    },
+    "4": {
+      "der_dim": 3,
+      "ambiguous": false,
+      "killing_negative_definite": true,
+      "rank": 1,
+      "conjugation_is_SO3_double_cover": true
+    },
+    "8": {
+      "der_dim": 14,
+      "ambiguous": false,
+      "killing_negative_definite": true,
+      "rank": 2
+    }
+  },
+  "criteria": {
+    "division_dims": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "der_dims": {
+      "1": 0,
+      "2": 0,
+      "4": 3,
+      "8": 14
+    },
+    "rank": {
+      "4": 1,
+      "8": 2
+    }
+  },
+  "verdict": {
+    "division_dims_match": true,
+    "der_dims_match": true,
+    "killing_negative_definite": true,
+    "ranks_match": true,
+    "double_cover": true,
+    "no_ambiguous_nullspace": true,
+    "PASS": true
+  },
+  "division_dims_found": [
+    1,
+    2,
+    4,
+    8
+  ]
+}

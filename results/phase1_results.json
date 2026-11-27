@@ -1,0 +1,395 @@
+{
+  "settings": {
+    "max_n": 9,
+    "restarts": 25,
+    "seed": 0
+  },
+  "runs": [
+    {
+      "law_set": "comm+assoc+composition",
+      "n": 1,
+      "solved": true,
+      "best_loss": 0.0,
+      "restarts_used": 1,
+      "seconds": 0.0,
+      "profile": {
+        "dim": 1,
+        "commutative": true,
+        "associative": true,
+        "alternative": true,
+        "composition": true
+      }
+    },
+    {
+      "law_set": "comm+assoc+composition",
+      "n": 2,
+      "solved": true,
+      "best_loss": 8.344599746857845e-27,
+      "restarts_used": 1,
+      "seconds": 2.87,
+      "profile": {
+        "dim": 2,
+        "commutative": true,
+        "associative": true,
+        "alternative": true,
+        "composition": true,
+        "every_imaginary_unit_squares_to_-1": true,
+        "left_mult_by_imaginary_unit_is_orthogonal": true,
+        "rotation_angle_deg": [
+          90.0
+        ],
+        "order_of_rotation": 4,
+        "max_angle_error_deg_for_random_unit_elements": 3.979039320256561e-13,
+        "isomorphic_to": "C"
+      }
+    },
+    {
+      "law_set": "comm+assoc+composition",
+      "n": 3,
+      "solved": false,
+      "best_loss": 13.526373739734238,
+      "restarts_used": 25,
+      "seconds": 1.12,
+      "profile": null
+    },
+    {
+      "law_set": "comm+assoc+composition",
+      "n": 4,
+      "solved": false,
+      "best_loss": 20.11342182715515,
+      "restarts_used": 25,
+      "seconds": 1.86,
+      "profile": null
+    },
+    {
+      "law_set": "comm+assoc+composition",
+      "n": 5,
+      "solved": false,
+      "best_loss": 55.047919887883765,
+      "restarts_used": 25,
+      "seconds": 3.69,
+      "profile": null
+    },
+    {
+      "law_set": "comm+assoc+composition",
+      "n": 6,
+      "solved": false,
+      "best_loss": 92.26424077499952,
+      "restarts_used": 25,
+      "seconds": 4.6,
+      "profile": null
+    },
+    {
+      "law_set": "comm+assoc+composition",
+      "n": 7,
+      "solved": false,
+      "best_loss": 139.57113845971006,
+      "restarts_used": 25,
+      "seconds": 6.04,
+      "profile": null
+    },
+    {
+      "law_set": "comm+assoc+composition",
+      "n": 8,
+      "solved": false,
+      "best_loss": 181.90587670687478,
+      "restarts_used": 25,
+      "seconds": 3.61,
+      "profile": null
+    },
+    {
+      "law_set": "comm+assoc+composition",
+      "n": 9,
+      "solved": false,
+      "best_loss": 248.55182069282452,
+      "restarts_used": 25,
+      "seconds": 7.76,
+      "profile": null
+    },
+    {
+      "law_set": "assoc+composition",
+      "n": 1,
+      "solved": true,
+      "best_loss": 0.0,
+      "restarts_used": 1,
+      "seconds": 0.0,
+      "profile": {
+        "dim": 1,
+        "commutative": true,
+        "associative": true,
+        "alternative": true,
+        "composition": true
+      }
+    },
+    {
+      "law_set": "assoc+composition",
+      "n": 2,
+      "solved": true,
+      "best_loss": 8.344599746857845e-27,
+      "restarts_used": 1,
+      "seconds": 0.03,
+      "profile": {
+        "dim": 2,
+        "commutative": true,
+        "associative": true,
+        "alternative": true,
+        "composition": true,
+        "every_imaginary_unit_squares_to_-1": true,
+        "left_mult_by_imaginary_unit_is_orthogonal": true,
+        "rotation_angle_deg": [
+          90.0
+        ],
+        "order_of_rotation": 4,
+        "max_angle_error_deg_for_random_unit_elements": 3.979039320256561e-13,
+        "isomorphic_to": "C"
+      }
+    },
+    {
+      "law_set": "assoc+composition",
+      "n": 3,
+      "solved": false,
+      "best_loss": 13.526373739734238,
+      "restarts_used": 25,
+      "seconds": 1.13,
+      "profile": null
+    },
+    {
+      "law_set": "assoc+composition",
+      "n": 4,
+      "solved": true,
+      "best_loss": 2.5493405149498112e-24,
+      "restarts_used": 1,
+      "seconds": 0.14,
+      "profile": {
+        "dim": 4,
+        "commutative": false,
+        "associative": true,
+        "alternative": true,
+        "composition": true,
+        "every_imaginary_unit_squares_to_-1": true,
+        "left_mult_by_imaginary_unit_is_orthogonal": true,
+        "rotation_angle_deg": [
+          90.0
+        ],
+        "order_of_rotation": 4,
+        "max_angle_error_deg_for_random_unit_elements": 9.478640095039736e-12,
+        "isomorphic_to": "H"
+      }
+    },
+    {
+      "law_set": "assoc+composition",
+      "n": 5,
+      "solved": false,
+      "best_loss": 36.30571212452318,
+      "restarts_used": 25,
+      "seconds": 3.67,
+      "profile": null
+    },
+    {
+      "law_set": "assoc+composition",
+      "n": 6,
+      "solved": false,
+      "best_loss": 66.35848881012832,
+      "restarts_used": 25,
+      "seconds": 3.22,
+      "profile": null
+    },
+    {
+      "law_set": "assoc+composition",
+      "n": 7,
+      "solved": false,
+      "best_loss": 110.30739403818176,
+      "restarts_used": 25,
+      "seconds": 4.6,
+      "profile": null
+    },
+    {
+      "law_set": "assoc+composition",
+      "n": 8,
+      "solved": false,
+      "best_loss": 142.78573281117988,
+      "restarts_used": 25,
+      "seconds": 3.73,
+      "profile": null
+    },
+    {
+      "law_set": "assoc+composition",
+      "n": 9,
+      "solved": false,
+      "best_loss": 210.96618850312143,
+      "restarts_used": 25,
+      "seconds": 6.28,
+      "profile": null
+    },
+    {
+      "law_set": "composition",
+      "n": 1,
+      "solved": true,
+      "best_loss": 0.0,
+      "restarts_used": 1,
+      "seconds": 0.0,
+      "profile": {
+        "dim": 1,
+        "commutative": true,
+        "associative": true,
+        "alternative": true,
+        "composition": true
+      }
+    },
+    {
+      "law_set": "composition",
+      "n": 2,
+      "solved": true,
+      "best_loss": 8.344599746857845e-27,
+      "restarts_used": 1,
+      "seconds": 0.02,
+      "profile": {
+        "dim": 2,
+        "commutative": true,
+        "associative": true,
+        "alternative": true,
+        "composition": true,
+        "every_imaginary_unit_squares_to_-1": true,
+        "left_mult_by_imaginary_unit_is_orthogonal": true,
+        "rotation_angle_deg": [
+          90.0
+        ],
+        "order_of_rotation": 4,
+        "max_angle_error_deg_for_random_unit_elements": 3.979039320256561e-13,
+        "isomorphic_to": "C"
+      }
+    },
+    {
+      "law_set": "composition",
+      "n": 3,
+      "solved": false,
+      "best_loss": 10.8839905785396,
+      "restarts_used": 25,
+      "seconds": 1.18,
+      "profile": null
+    },
+    {
+      "law_set": "composition",
+      "n": 4,
+      "solved": true,
+      "best_loss": 3.669735099530087e-24,
+      "restarts_used": 1,
+      "seconds": 0.15,
+      "profile": {
+        "dim": 4,
+        "commutative": false,
+        "associative": true,
+        "alternative": true,
+        "composition": true,
+        "every_imaginary_unit_squares_to_-1": true,
+        "left_mult_by_imaginary_unit_is_orthogonal": true,
+        "rotation_angle_deg": [
+          90.0
+        ],
+        "order_of_rotation": 4,
+        "max_angle_error_deg_for_random_unit_elements": 1.2391865311656147e-11,
+        "isomorphic_to": "H"
+      }
+    },
+    {
+      "law_set": "composition",
+      "n": 5,
+      "solved": false,
+      "best_loss": 30.119881165363942,
+      "restarts_used": 25,
+      "seconds": 3.32,
+      "profile": null
+    },
+    {
+      "law_set": "composition",
+      "n": 6,
+      "solved": false,
+      "best_loss": 50.88963138272841,
+      "restarts_used": 25,
+      "seconds": 4.77,
+      "profile": null
+    },
+    {
+      "law_set": "composition",
+      "n": 7,
+      "solved": false,
+      "best_loss": 64.72027886822761,
+      "restarts_used": 25,
+      "seconds": 7.42,
+      "profile": null
+    },
+    {
+      "law_set": "composition",
+      "n": 8,
+      "solved": true,
+      "best_loss": 1.30510767430964e-24,
+      "restarts_used": 5,
+      "seconds": 0.87,
+      "profile": {
+        "dim": 8,
+        "commutative": false,
+        "associative": false,
+        "alternative": true,
+        "composition": true,
+        "every_imaginary_unit_squares_to_-1": true,
+        "left_mult_by_imaginary_unit_is_orthogonal": true,
+        "rotation_angle_deg": [
+          90.0
+        ],
+        "order_of_rotation": 4,
+        "max_angle_error_deg_for_random_unit_elements": 4.533262654149439e-12,
+        "isomorphic_to": "O (8-dim composition algebra; unique up to iso by Hurwitz)"
+      }
+    },
+    {
+      "law_set": "composition",
+      "n": 9,
+      "solved": false,
+      "best_loss": 63.33474608014811,
+      "restarts_used": 25,
+      "seconds": 4.48,
+      "profile": null
+    }
+  ],
+  "summary": {
+    "comm+assoc+composition": {
+      "dimensions_found": [
+        1,
+        2
+      ],
+      "theory": [
+        1,
+        2
+      ],
+      "matches_theory": true
+    },
+    "assoc+composition": {
+      "dimensions_found": [
+        1,
+        2,
+        4
+      ],
+      "theory": [
+        1,
+        2,
+        4
+      ],
+      "matches_theory": true
+    },
+    "composition": {
+      "dimensions_found": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "theory": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "matches_theory": true
+    }
+  }
+}

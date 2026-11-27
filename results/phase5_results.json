@@ -1,0 +1,43 @@
+{
+  "P5a": {
+    "complex_best": 8.485281374238586,
+    "real_best": 6.828427124746189,
+    "six_root_two": 8.485281374238571,
+    "paper_real_bound": 7.6605
+  },
+  "P5b": {
+    "(1,3)": {
+      "found_k": 4,
+      "expected_k": 4
+    },
+    "(3,1)": {
+      "found_k": 4,
+      "expected_k": 4
+    },
+    "(3,0)": {
+      "found_k": 2,
+      "expected_k": 2
+    },
+    "(2,0)": {
+      "found_k": 2,
+      "expected_k": 2
+    },
+    "(4,1)": {
+      "found_k": 4,
+      "expected_k": 4
+    },
+    "(1,0)": {
+      "found_k": 1,
+      "expected_k": 1
+    }
+  },
+  "P5c": {
+    "max_error": 3.948369409201291e-13
+  },
+  "verdict": {
+    "P5a": true,
+    "P5b": true,
+    "P5c": true,
+    "PASS": true
+  }
+}
