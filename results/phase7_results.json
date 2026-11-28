@@ -1,0 +1,53 @@
+{
+  "R1": {
+    "u(1) on C": {
+      "k": 100,
+      "N": 2,
+      "R1": 0.0,
+      "note": "abelian/1-dim irrep: projective orbit is a point"
+    },
+    "su(2) on H": {
+      "k": 29,
+      "N": 59,
+      "weyl": 1.9953867596885575,
+      "heat": 2.008095627043476,
+      "R1": 2.001741193366017
+    },
+    "su(3) on O": {
+      "k": 6,
+      "N": 56,
+      "weyl": 5.1365303638215805,
+      "heat": 3.47361526067293,
+      "R1": 4.305072812247255
+    }
+  },
+  "R1_total": 6.306814005613273,
+  "R2_per_factor": {
+    "u(1) on C": 1,
+    "su(2) on H": 2,
+    "su(3) on O": 5
+  },
+  "R2_whole": 12,
+  "R3": {
+    "nodes": 64,
+    "diameter": 6,
+    "R3": null,
+    "note": "undefined (finite graph)",
+    "degree": [
+      6
+    ]
+  },
+  "verdict": {
+    "values": {
+      "R1": 6.306814005613273,
+      "R2": 12.0,
+      "R3": null
+    },
+    "all_defined": false,
+    "agreement": false,
+    "conclusion": "undetermined: the readouts do not agree on a dimension for this structure",
+    "single_readouts_near_4_(not_a_derivation)": [
+      "R1[su(3) on O]"
+    ]
+  }
+}

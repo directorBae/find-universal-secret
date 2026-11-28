@@ -18,6 +18,7 @@
 | Phase 5 | 실수 vs 복소 QM (6√2), 디랙 4성분, E² = p² + m² | ✅ PASS (재검증 1회) · `results/phase5_report.md` |
 | Phase 6 | 진화 탐색 + 물리적 관측 기준 (법칙 제안: Claude) → C⊗H⊗O, 발견 없음 | ✅ PASS (재검증 v2) · `results/phase6_report.md` |
 | Phase 6c | 순환논증 제거: 4D를 전제한 기준 전부 배제, 차원은 출력 | ✅ C⊗H⊗O 3/3, **시공간 차원은 도출되지 않음** · `results/phase6c_report.md` |
+| Phase 7 | 비순환 차원 판독: 스펙트럼 · 궤도 · 얽힘 · 합의 | ✅ 대조군 통과, C⊗H⊗O는 **차원을 정하지 않음** (6.3 / 12 / 정의 불가) · `results/phase7_report.md` |
 
 **Phase 1 결과 요약.** 차원 n을 1부터 9까지 돌리면서 실수 계수 곱셈표를 맹목적으로 탐색했습니다. 합성 법칙 |xy| = |x||y|를 요구하면 정확히 **1, 2, 4, 8차원에서만** 해가 나왔고, 각각 R, C, H, O로 판정됐습니다(후르비츠 정리 재현). 결합법칙·교대법칙은 요구하지 않았는데도 저절로 성립했습니다. 단위 원소를 곱하는 것이 회전이라는 성질도 측정으로 확인했습니다.
 
@@ -41,6 +42,7 @@ algebra_search/
   laws.py       Phase 6 법칙 라이브러리, 부호 있는 합성, 분할 케일리–딕슨
   observe.py    관측 사전: 대수 → 3+1 시공간, 스피너, 편광, 복소 QM, SU(3), SU(2)
   evolve.py     진화 탐색 (중간 저장·재개 지원)
+  readout.py    비순환 차원 판독: 퍼지 공간 스펙트럼, 일반 궤도, 생성자 그래프 얽힘
 run_phase*.py   각 Phase 실행 + 사전 기준 판정 → results/phase*_results.json
 tests/          pytest
 research_notes/ 선행연구 원노트
@@ -56,6 +58,7 @@ python run_phase1.py --max-n 9
 python run_phase1b.py; python run_phase2.py; python run_phase3.py; python run_phase4.py; python run_phase5.py
 python run_phase6.py   # 기본 4스레드·낮은 우선순위, results/phase6_ckpt/에서 이어서 실행
 python run_phase6c.py  # 순환논증 제거판
+python run_phase7.py   # 비순환 차원 판독
 ```
 
 필요 패키지: Python 3.11, `pip install -r requirements.txt` (numpy, scipy, sympy, torch CPU, networkx, pytest).
