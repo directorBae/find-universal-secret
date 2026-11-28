@@ -1,0 +1,20 @@
+R: triality {'dim_tri': 0, 'classes': 1}   Jordan max n >= 5 (no bound found)
+C: triality {'dim_tri': 2, 'classes': 3}   Jordan max n >= 5 (no bound found)
+H: triality {'dim_tri': 9, 'classes': 3}   Jordan max n >= 5 (no bound found)
+O: triality {'dim_tri': 28, 'classes': 3}   Jordan max n 3
+VERDICT: {
+ "values": {
+  "M1_triality_classes_O": 3,
+  "M3_spectral_minimum": 2,
+  "M4_exceptional_jordan": 3
+ },
+ "global_agreement": false,
+ "agreeing_groups": [
+  [
+   "M1_triality_classes_O",
+   "M4_exceptional_jordan"
+  ]
+ ],
+ "M1_is_structural_(same_for_C_H_O)": true,
+ "conclusion": "undetermined: intrinsic principles do not agree on m"
+}

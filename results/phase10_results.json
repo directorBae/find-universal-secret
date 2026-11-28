@@ -1,0 +1,54 @@
+{
+  "M1_triality": {
+    "R": {
+      "dim_tri": 0,
+      "classes": 1
+    },
+    "C": {
+      "dim_tri": 2,
+      "classes": 3
+    },
+    "H": {
+      "dim_tri": 9,
+      "classes": 3
+    },
+    "O": {
+      "dim_tri": 28,
+      "classes": 3
+    }
+  },
+  "M4_jordan": {
+    "R": {
+      "max_n": ">= 5 (no bound found)",
+      "residual_at_max_plus_1": 2.703676878263311e-16
+    },
+    "C": {
+      "max_n": ">= 5 (no bound found)",
+      "residual_at_max_plus_1": 4.1144170014049117e-16
+    },
+    "H": {
+      "max_n": ">= 5 (no bound found)",
+      "residual_at_max_plus_1": 3.330525086841682e-16
+    },
+    "O": {
+      "max_n": 3,
+      "residual_at_max_plus_1": 0.4911068652906313
+    }
+  },
+  "verdict": {
+    "values": {
+      "M1_triality_classes_O": 3,
+      "M3_spectral_minimum": 2,
+      "M4_exceptional_jordan": 3
+    },
+    "global_agreement": false,
+    "agreeing_groups": [
+      [
+        "M1_triality_classes_O",
+        "M4_exceptional_jordan"
+      ]
+    ],
+    "M1_is_structural_(same_for_C_H_O)": true,
+    "conclusion": "undetermined: intrinsic principles do not agree on m"
+  }
+}
