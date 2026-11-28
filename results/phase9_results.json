@@ -1,0 +1,111 @@
+{
+  "P1_random_2local_chain": {
+    "exists": true,
+    "best_loss": 2.8362965071447853e-11,
+    "n_success": 2,
+    "n_graph_classes": 1,
+    "degree_sequences": [
+      [
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    ],
+    "same_weight_multiset": false,
+    "unique": false,
+    "n_distinct_eigenvalues": 32,
+    "counting_free_dimension_lower_bound": 59,
+    "jacobian_free_dimension": 59,
+    "unique_by_counting": false,
+    "losses": [
+      2.8362965071447853e-11,
+      8.072519105896342e-11,
+      1.911862223583272e-10,
+      2.3221871155624912e-10
+    ]
+  },
+  "P2_GUE": {
+    "exists": true,
+    "best_loss": 8.638440141490846e-12,
+    "n_success": 6,
+    "n_graph_classes": 1,
+    "degree_sequences": [
+      [
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    ],
+    "same_weight_multiset": false,
+    "unique": false,
+    "n_distinct_eigenvalues": 32,
+    "counting_free_dimension_lower_bound": 59,
+    "jacobian_free_dimension": 59,
+    "unique_by_counting": false,
+    "losses": [
+      8.638440141490846e-12,
+      1.4391581072855727e-11,
+      2.5994960582903553e-11,
+      2.771944455850491e-11,
+      5.055854945135744e-11,
+      5.2937347745767274e-11
+    ]
+  },
+  "P3_degenerate_Z1+0.5Z2": {
+    "exists": true,
+    "best_loss": 3.2495633240897577e-12,
+    "n_success": 1,
+    "n_graph_classes": 1,
+    "degree_sequences": [
+      [
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    ],
+    "same_weight_multiset": true,
+    "unique": true,
+    "n_distinct_eigenvalues": 4,
+    "counting_free_dimension_lower_bound": 87,
+    "jacobian_free_dimension": null,
+    "unique_by_counting": false,
+    "losses": [
+      3.2495633240897577e-12,
+      7.362400766696778e-09,
+      1.3042782942297136e-08,
+      0.003694623612443552
+    ]
+  },
+  "TARGET_H_alg": {
+    "exists": false,
+    "best_loss": 1.9930240079471343e-09,
+    "unique": null,
+    "n_distinct_eigenvalues": 4,
+    "counting_free_dimension_lower_bound": 87,
+    "unique_by_counting": false,
+    "losses": [
+      1.9930240079471343e-09,
+      3.591028607105e-09,
+      4.405590731526168e-09,
+      4.976977931904465e-09,
+      6.022306632210116e-09,
+      8.702722053419916e-09,
+      0.0069129564179415464,
+      0.014019299094647796
+    ]
+  },
+  "verdict": {
+    "P1_exists_nonunique": true,
+    "P2_no_local_structure": false,
+    "P3_exists_nonunique": true,
+    "target_exists": false,
+    "target_unique": false,
+    "conclusion": "spectrum does NOT select locality at the algebra's size (5 qubits)"
+  }
+}
