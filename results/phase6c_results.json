@@ -1,0 +1,269 @@
+{
+  "runs": [
+    {
+      "seed": 0,
+      "best_fitness": 2.999,
+      "best_genome": [
+        "[2|commutative+composition+right_alternative,q=0]",
+        "[8|composition+right_alternative,q=0]",
+        "[4|composition,q=0]"
+      ],
+      "history": [
+        0.99996875,
+        0.99996875,
+        1.999375,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        2.999,
+        2.999
+      ]
+    },
+    {
+      "seed": 1,
+      "best_fitness": 2.999,
+      "best_genome": [
+        "[2|composition,q=0]",
+        "[8|composition,q=0]",
+        "[4|composition+right_alternative,q=0]"
+      ],
+      "history": [
+        0.99996875,
+        1.9995,
+        1.9995,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999
+      ]
+    },
+    {
+      "seed": 2,
+      "best_fitness": 2.999,
+      "best_genome": [
+        "[2|composition,q=0]",
+        "[4|alternative+composition+left_alternative,q=0]",
+        "[8|composition+flexible,q=0]"
+      ],
+      "history": [
+        0.99996875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        1.999875,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999,
+        2.999
+      ]
+    }
+  ],
+  "audit": [
+    {
+      "seed": 0,
+      "factors": [
+        {
+          "gene": "[2|commutative+composition+right_alternative,q=0]",
+          "label": "C",
+          "reverified": true,
+          "features_reproduced": true,
+          "N": {
+            "complex_centre": true,
+            "su3": false,
+            "su2": false
+          },
+          "reference_only_Herm2_D": 4
+        },
+        {
+          "gene": "[8|composition+right_alternative,q=0]",
+          "label": "O",
+          "reverified": true,
+          "features_reproduced": true,
+          "N": {
+            "complex_centre": false,
+            "su3": true,
+            "su2": false
+          },
+          "reference_only_Herm2_D": 10
+        },
+        {
+          "gene": "[4|composition,q=0]",
+          "label": "H",
+          "reverified": true,
+          "features_reproduced": true,
+          "N": {
+            "complex_centre": false,
+            "su3": false,
+            "su2": true
+          },
+          "reference_only_Herm2_D": 6
+        }
+      ],
+      "noncircular_observables": {
+        "N1_complex_QM": true,
+        "N2_su3": true,
+        "N3_su2": true
+      },
+      "spacetime_dimension_noncircular": "undetermined: no non-circular algebra->spacetime readout"
+    },
+    {
+      "seed": 1,
+      "factors": [
+        {
+          "gene": "[2|composition,q=0]",
+          "label": "C",
+          "reverified": true,
+          "features_reproduced": true,
+          "N": {
+            "complex_centre": true,
+            "su3": false,
+            "su2": false
+          },
+          "reference_only_Herm2_D": 4
+        },
+        {
+          "gene": "[8|composition,q=0]",
+          "label": "O",
+          "reverified": true,
+          "features_reproduced": true,
+          "N": {
+            "complex_centre": false,
+            "su3": true,
+            "su2": false
+          },
+          "reference_only_Herm2_D": 10
+        },
+        {
+          "gene": "[4|composition+right_alternative,q=0]",
+          "label": "H",
+          "reverified": true,
+          "features_reproduced": true,
+          "N": {
+            "complex_centre": false,
+            "su3": false,
+            "su2": true
+          },
+          "reference_only_Herm2_D": 6
+        }
+      ],
+      "noncircular_observables": {
+        "N1_complex_QM": true,
+        "N2_su3": true,
+        "N3_su2": true
+      },
+      "spacetime_dimension_noncircular": "undetermined: no non-circular algebra->spacetime readout"
+    },
+    {
+      "seed": 2,
+      "factors": [
+        {
+          "gene": "[2|composition,q=0]",
+          "label": "C",
+          "reverified": true,
+          "features_reproduced": true,
+          "N": {
+            "complex_centre": true,
+            "su3": false,
+            "su2": false
+          },
+          "reference_only_Herm2_D": 4
+        },
+        {
+          "gene": "[4|alternative+composition+left_alternative,q=0]",
+          "label": "H",
+          "reverified": true,
+          "features_reproduced": true,
+          "N": {
+            "complex_centre": false,
+            "su3": false,
+            "su2": true
+          },
+          "reference_only_Herm2_D": 6
+        },
+        {
+          "gene": "[8|composition+flexible,q=0]",
+          "label": "O",
+          "reverified": true,
+          "features_reproduced": true,
+          "N": {
+            "complex_centre": false,
+            "su3": true,
+            "su2": false
+          },
+          "reference_only_Herm2_D": 10
+        }
+      ],
+      "noncircular_observables": {
+        "N1_complex_QM": true,
+        "N2_su3": true,
+        "N3_su2": true
+      },
+      "spacetime_dimension_noncircular": "undetermined: no non-circular algebra->spacetime readout"
+    }
+  ],
+  "verdict": {
+    "C1_no_excluded_ingredient": "tests/test_noncircular.py",
+    "C2_reproducible": true,
+    "C3_all_factors_audited_and_reverified": true,
+    "top_fitness": 2.999,
+    "prediction1_best_is_CxHxO": true,
+    "prediction2_dimension_undetermined": true,
+    "reference_only_Herm2_dimensions_among_best_factors": [
+      4,
+      6,
+      10
+    ]
+  },
+  "seconds": 451.05985832214355
+}

@@ -171,3 +171,21 @@ def observables(features: list[dict]) -> dict:
 def fitness(features: list[dict]) -> float:
     total_dim = int(np.prod([f["dim"] for f in features]))
     return sum(observables(features).values()) - 0.001 * total_dim / 64
+
+
+# ------------------------------------------------- Phase 6c: non-circular score
+# Only observations whose statement and proof do not define the universe as 4D
+# (docs/phase6c_criteria.md). These functions must not touch herm2_signature,
+# spinor counts, polarisation counts or any spacetime role.
+
+def noncircular_observables(features: list[dict]) -> dict:
+    return {
+        "N1_complex_QM": any(f["complex_centre"] for f in features),
+        "N2_su3": any(f["su3"] for f in features),
+        "N3_su2": any(f["su2"] for f in features),
+    }
+
+
+def noncircular_fitness(features: list[dict]) -> float:
+    total_dim = int(np.prod([f["dim"] for f in features]))
+    return sum(noncircular_observables(features).values()) - 0.001 * total_dim / 64

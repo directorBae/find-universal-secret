@@ -17,6 +17,7 @@
 | Phase 4 | 회전 vs 부스트, so(1,3), 3+1 필터 | ✅ PASS · `results/phase4_report.md` |
 | Phase 5 | 실수 vs 복소 QM (6√2), 디랙 4성분, E² = p² + m² | ✅ PASS (재검증 1회) · `results/phase5_report.md` |
 | Phase 6 | 진화 탐색 + 물리적 관측 기준 (법칙 제안: Claude) → C⊗H⊗O, 발견 없음 | ✅ PASS (재검증 v2) · `results/phase6_report.md` |
+| Phase 6c | 순환논증 제거: 4D를 전제한 기준 전부 배제, 차원은 출력 | ✅ C⊗H⊗O 3/3, **시공간 차원은 도출되지 않음** · `results/phase6c_report.md` |
 
 **Phase 1 결과 요약.** 차원 n을 1부터 9까지 돌리면서 실수 계수 곱셈표를 맹목적으로 탐색했습니다. 합성 법칙 |xy| = |x||y|를 요구하면 정확히 **1, 2, 4, 8차원에서만** 해가 나왔고, 각각 R, C, H, O로 판정됐습니다(후르비츠 정리 재현). 결합법칙·교대법칙은 요구하지 않았는데도 저절로 성립했습니다. 단위 원소를 곱하는 것이 회전이라는 성질도 측정으로 확인했습니다.
 
@@ -54,6 +55,7 @@ python -m algebra_search.symbolic
 python run_phase1.py --max-n 9
 python run_phase1b.py; python run_phase2.py; python run_phase3.py; python run_phase4.py; python run_phase5.py
 python run_phase6.py   # 기본 4스레드·낮은 우선순위, results/phase6_ckpt/에서 이어서 실행
+python run_phase6c.py  # 순환논증 제거판
 ```
 
 필요 패키지: Python 3.11, `pip install -r requirements.txt` (numpy, scipy, sympy, torch CPU, networkx, pytest).

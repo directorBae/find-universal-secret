@@ -114,14 +114,14 @@ def solve_factor(gene: Gene, restarts=8, seed=0):
     return None
 
 
-def evaluate(genome, cache):
+def evaluate(genome, cache, fitness_fn=fitness):
     feats = []
     for g in genome:
         C, f = cache.get(g)
         if C is None:
             return -1.0, None
         feats.append(f)
-    return fitness(feats), feats
+    return fitness_fn(feats), feats
 
 
 # ---------------------------------------------------------------- operators
@@ -170,9 +170,18 @@ def crossover(a, b, rng):
     return (a[0],) + tuple(pool[:2])
 
 
-def run_ea(seed=0, pop_size=24, generations=25, cache=None, log=print, state_path=None):
+def crossover_roleless(a, b, rng):
+    """Phase 6c: no spacetime/internal roles - draw up to 3 factors from the union of both parents."""
+    pool = list(dict.fromkeys(list(a) + list(b)))
+    rng.shuffle(pool)
+    return tuple(pool[:rng.choice([1, 2, 3])]) if len(pool) > 1 else tuple(pool)
+
+
+def run_ea(seed=0, pop_size=24, generations=25, cache=None, log=print, state_path=None,
+           fitness_fn=fitness, crossover_fn=crossover):
     """state_path: pickle of (gen, pop, rng state, history, best) written after every
-    generation; if it exists the run resumes from it."""
+    generation; if it exists the run resumes from it. fitness_fn / crossover_fn let Phase 6c
+    swap in the non-circular score and the role-free crossover."""
     rng = random.Random(seed)
     cache = cache or FactorCache(seed=0)
     state_path = Path(state_path) if state_path else None
@@ -189,7 +198,7 @@ def run_ea(seed=0, pop_size=24, generations=25, cache=None, log=print, state_pat
             pop.append(tuple(random_gene(rng) for _ in range(rng.choice([1, 2, 3]))))
         history, best = [], (-np.inf, None)
     for gen in range(start, generations):
-        scored = sorted(((evaluate(g, cache)[0], g) for g in pop), key=lambda t: -t[0])
+        scored = sorted(((evaluate(g, cache, fitness_fn)[0], g) for g in pop), key=lambda t: -t[0])
         if scored[0][0] > best[0]:
             best = scored[0]
         history.append(scored[0][0])
@@ -201,7 +210,7 @@ def run_ea(seed=0, pop_size=24, generations=25, cache=None, log=print, state_pat
 
         nxt = list(elite)
         while len(nxt) < pop_size:
-            child = crossover(tournament(), tournament(), rng) if rng.random() < 0.3 else tournament()
+            child = crossover_fn(tournament(), tournament(), rng) if rng.random() < 0.3 else tournament()
             for _ in range(rng.choice([1, 1, 2])):
                 child = mutate(child, rng)
             nxt.append(child)
