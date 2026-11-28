@@ -28,7 +28,9 @@ def derivations(C: np.ndarray, tol: float = 1e-7):
     M = (np.einsum("mp,ijq->ijmpq", I, C)
          - np.einsum("iq,pjm->ijmpq", I, C)
          - np.einsum("jq,ipm->ijmpq", I, C)).reshape(n ** 3, n * n)
-    _, s, Vt = np.linalg.svd(M)
+    # thin SVD: M is n^3 x n^2, so all n^2 right vectors are still returned; full_matrices=True
+    # would build an n^3 x n^3 U (3 GB at n = 27)
+    _, s, Vt = np.linalg.svd(M, full_matrices=False)
     s_full = np.concatenate([s, np.zeros(n * n - len(s))]) if len(s) < n * n else s
     smax = s_full[0] if s_full[0] > 0 else 1.0
     null = s_full < tol * smax

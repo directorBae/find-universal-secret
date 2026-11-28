@@ -1,0 +1,92 @@
+{
+  "rows": {
+    "R": {
+      "dim_J": 6,
+      "R1_detail": {
+        "k": 11,
+        "N": 45,
+        "weyl": 1.991663416888791,
+        "heat": 2.012929082651321,
+        "R1": 2.002296249770056,
+        "levels": 44
+      },
+      "values": {
+        "R1_fuzzy": 2.002296249770056,
+        "R2_generic_orbit": 3.0,
+        "R3_finite_graph": null,
+        "L3_rank": 1.0,
+        "L4_group_dim": 3.0,
+        "L7_jordan_degree": 3.0
+      }
+    },
+    "C": {
+      "dim_J": 9,
+      "R1_detail": {
+        "k": 2,
+        "N": 27,
+        "levels": 8,
+        "R1": null,
+        "note": "undefined (finite size)"
+      },
+      "values": {
+        "R1_fuzzy": null,
+        "R2_generic_orbit": 6.0,
+        "R3_finite_graph": null,
+        "L3_rank": 2.0,
+        "L4_group_dim": 8.0,
+        "L7_jordan_degree": 3.0
+      }
+    },
+    "H": {
+      "dim_J": 15,
+      "R1_detail": {
+        "k": 1,
+        "N": 14,
+        "levels": 4,
+        "R1": null,
+        "note": "undefined (finite size)"
+      },
+      "values": {
+        "R1_fuzzy": null,
+        "R2_generic_orbit": 12.0,
+        "R3_finite_graph": null,
+        "L3_rank": 3.0,
+        "L4_group_dim": 21.0,
+        "L7_jordan_degree": 3.0
+      }
+    },
+    "O": {
+      "dim_J": 27,
+      "R1_detail": {
+        "k": 1,
+        "N": 26,
+        "levels": 4,
+        "R1": null,
+        "note": "undefined (finite size)"
+      },
+      "values": {
+        "R1_fuzzy": null,
+        "R2_generic_orbit": 24.0,
+        "R3_finite_graph": null,
+        "L3_rank": 4.0,
+        "L4_group_dim": 52.0,
+        "L7_jordan_degree": 3.0
+      }
+    }
+  },
+  "verdict": {
+    "values_J3O": {
+      "R1_fuzzy": null,
+      "R2_generic_orbit": 24.0,
+      "R3_finite_graph": null,
+      "L3_rank": 4.0,
+      "L4_group_dim": 52.0,
+      "L7_jordan_degree": 3.0
+    },
+    "all_defined": false,
+    "global_agreement": false,
+    "agreeing_groups": [],
+    "conclusion": "undetermined: readouts on J3(O) do not agree",
+    "L3_rank_4_coincidence_candidate": true
+  }
+}
