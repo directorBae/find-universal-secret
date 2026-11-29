@@ -1,0 +1,8 @@
+C:\Users\user\Desktop\¹èÁ¤¿ø\personalresearch\algebra_search\symmetry.py:56: ComplexWarning: Casting complex values to real discards the imaginary part
+  f[a, b] = np.linalg.lstsq(B, comm.ravel(), rcond=None)[0]
+complex fuzzy CP2 k=4: {'N': 15, 'levels': 4, 'R1': None}  (0s)
+complex fuzzy CP2 k=6: {'N': 28, 'levels': 6, 'R1': None}  (0s)
+complex fuzzy CP2 k=8: {'N': 45, 'levels': 8, 'R1': None}  (0s)
+complex fuzzy CP2 k=10: {'N': 66, 'levels': 10, 'weyl': 3.6946512563556517, 'heat': 3.6883697458114755, 'R1': 3.6915105010835636}  (1s)
+complex fuzzy CP2 k=14: {'N': 120, 'levels': 14, 'weyl': 3.79376737827438, 'heat': 3.681441035697755, 'R1': 3.7376042069860675}  (5s)
+complex fuzzy CP2 k=18: {'N': 190, 'levels': 18, 'weyl': 3.8922227481627707, 'heat': 3.8506826735308626, 'R1': 3.8714527108468166}  (33s)

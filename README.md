@@ -23,6 +23,10 @@
 | Phase 9 | 스펙트럼이 국소성을 고르는가 (CPR, 5큐비트) | ⚠️ 사전 기대 2건 정정. **이 크기에서는 원리적으로 불가능** (매개변수 90 > 조건 31) · `results/phase9_report.md` |
 | Phase 10 | 벌 수 m을 정하는 내재적 원리 (삼중성 · 스펙트럼 하한 · 예외 조르당) | 미결정 (3 / 2 / 3). O에 특유한 내재적 3(J₃(O))이 하한 m ≥ 2를 만족 · `results/phase10_report.md` |
 | Phase 11 | 예외 조르당 대수 J₃(O)의 차원 판독 | 대조군 통과 (f₄ 수치 재현). 판독 6개 중 합의 없음 → **차원 미결정** · `results/phase11_report.md` |
+| Phase 12 | 퍼지 스펙트럼 범위 확장 (무게 블록법, N ≤ 324) | 예측 1건 실패. su(3)의 "≈ 4"는 표현의 실수/복소 선택에 의존. 결론 유지 · `results/phase12_report.md` |
+| Phase 13 | 에너지 원리 (graphity형) | 바닥상태는 K₆,₆ / Q₆ 덩어리(유한). 담금질의 "3"은 출발 조건의 기억 · `results/phase13_report.md` |
+
+**연구 요약:** [`docs/RESEARCH_SUMMARY.md`](docs/RESEARCH_SUMMARY.md)
 
 **Phase 1 결과 요약.** 차원 n을 1부터 9까지 돌리면서 실수 계수 곱셈표를 맹목적으로 탐색했습니다. 합성 법칙 |xy| = |x||y|를 요구하면 정확히 **1, 2, 4, 8차원에서만** 해가 나왔고, 각각 R, C, H, O로 판정됐습니다(후르비츠 정리 재현). 결합법칙·교대법칙은 요구하지 않았는데도 저절로 성립했습니다. 단위 원소를 곱하는 것이 회전이라는 성질도 측정으로 확인했습니다.
 
@@ -51,6 +55,8 @@ algebra_search/
   spectral_locality.py  스펙트럼만으로 2-국소 분해 탐색, 유일성 셈과 야코비안
   multiplicity.py 삼중성 대수와 표현 동치, 예외 조르당 대수 검사
   albert.py     J₃(K) 조르당 곱 텐서, 조르당 차수
+  fuzzy_blocks.py 퍼지 라플라시안의 정확한 무게 블록 대각화
+  graphity.py   차수 보존 이중 간선 교환 담금질, 4-사이클 점진 계산
 run_phase*.py   각 Phase 실행 + 사전 기준 판정 → results/phase*_results.json
 tests/          pytest
 research_notes/ 선행연구 원노트
@@ -71,6 +77,8 @@ python run_phase8.py   # 국소성 규칙 앙상블
 python run_phase9.py   # 스펙트럼 국소성 (약 10분)
 python run_phase10.py  # 벌 수 원리
 python run_phase11.py  # J₃(O) 판독
+python run_phase12.py  # 퍼지 범위 확장 (f₄ 단계가 약 30분)
+python run_phase13.py; python run_phase13_v2.py  # 에너지 원리
 ```
 
 필요 패키지: Python 3.11, `pip install -r requirements.txt` (numpy, scipy, sympy, torch CPU, networkx, pytest).

@@ -1,0 +1,22 @@
+VA: {'components': 2, 'largest': 988, 'diameter': 15, 'H': 3.200192123967075, 'S': 2.263201995074648, 'dimension': 2.7316970595208616, 'c4_per_node_start': 0.24, 'c4_per_node_end': 49.112, 'optimum': 75.0, 'fraction_of_optimum': 0.6548266666666667, 'max_codegree': 6, 'seconds': 102}
+VB: {'components': 1, 'largest': 1000, 'diameter': 8, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node_start': 0.24, 'c4_per_node_end': 7.228, 'optimum': 15.0, 'fraction_of_optimum': 0.48186666666666667, 'max_codegree': 2, 'seconds': 104}
+VA_Z3: {'components': 1, 'largest': 1000, 'diameter': 14, 'H': 3.143311051050487, 'S': 2.771792060689502, 'dimension': 2.9575515558699945, 'c4_per_node_start': 12.0, 'c4_per_node_end': 48.42, 'optimum': 75.0, 'fraction_of_optimum': 0.6456000000000001, 'max_codegree': 6, 'seconds': 129}
+VB_Z3: {'components': 1, 'largest': 1000, 'diameter': 15, 'H': 2.9493921182838188, 'S': 3.164084784506995, 'dimension': 3.0567384513954066, 'c4_per_node_start': 12.0, 'c4_per_node_end': 11.944, 'optimum': 15.0, 'fraction_of_optimum': 0.7962666666666667, 'max_codegree': 2, 'seconds': 148}
+VERDICT: {
+ "VA": {
+  "dimension": 2.7316970595208616,
+  "fraction_of_optimum": 0.6548266666666667
+ },
+ "VB": {
+  "dimension": null,
+  "fraction_of_optimum": 0.48186666666666667
+ },
+ "VA_Z3": {
+  "dimension": 2.9575515558699945,
+  "fraction_of_optimum": 0.6456000000000001
+ },
+ "VB_Z3": {
+  "dimension": 3.0567384513954066,
+  "fraction_of_optimum": 0.7962666666666667
+ }
+}

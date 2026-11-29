@@ -1,0 +1,69 @@
+{
+  "V0_random_regular": {
+    "components": 1,
+    "largest": 1000,
+    "diameter": 6,
+    "dimension": null,
+    "note": "undefined (small or low-diameter component)",
+    "c4_start": 60,
+    "c4_end": 60,
+    "c4_per_node": 0.24,
+    "max_codegree": 2,
+    "seconds": 0
+  },
+  "VA_max_C4": {
+    "components": 1,
+    "largest": 1000,
+    "diameter": 8,
+    "dimension": null,
+    "note": "undefined (small or low-diameter component)",
+    "c4_start": 60,
+    "c4_end": 3901,
+    "c4_per_node": 15.604,
+    "max_codegree": 6,
+    "seconds": 10
+  },
+  "VB_max_C4_codeg_le_2": {
+    "components": 1,
+    "largest": 1000,
+    "diameter": 7,
+    "dimension": null,
+    "note": "undefined (small or low-diameter component)",
+    "c4_start": 60,
+    "c4_end": 1303,
+    "c4_per_node": 5.212,
+    "max_codegree": 2,
+    "seconds": 9
+  },
+  "VA_from_Z3": {
+    "components": 1,
+    "largest": 1000,
+    "diameter": 8,
+    "dimension": null,
+    "note": "undefined (small or low-diameter component)",
+    "c4_start": 3000,
+    "c4_end": 3755,
+    "c4_per_node": 15.02,
+    "max_codegree": 6,
+    "seconds": 10
+  },
+  "VB_from_Z3": {
+    "components": 1,
+    "largest": 1000,
+    "diameter": 7,
+    "dimension": null,
+    "note": "undefined (small or low-diameter component)",
+    "c4_start": 3000,
+    "c4_end": 1292,
+    "c4_per_node": 5.168,
+    "max_codegree": 2,
+    "seconds": 10
+  },
+  "verdict": {
+    "VA_crumples_or_undefined": true,
+    "VA_from_Z3_undefined": true,
+    "VB_dimension": null,
+    "VB_from_Z3_dimension": null,
+    "conclusion": "algebra-derived energy principle alone does not produce a finite-dimensional geometry"
+  }
+}
