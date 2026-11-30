@@ -1,0 +1,114 @@
+VA|2.0|random: {'components': 1, 'largest': 1000, 'diameter': 12, 'H': 3.4079380541011535, 'S': 3.090347775736969, 'dimension': 3.2491429149190614, 'c4_per_node': 43.812, 'seconds': 96}
+VA|2.0|Z3: {'components': 1, 'largest': 1000, 'diameter': 11, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 44.0, 'seconds': 122}
+VA|3.0|random: {'components': 1, 'largest': 1000, 'diameter': 12, 'H': 3.312691285160129, 'S': 2.133647915625999, 'dimension': 2.7231696003930637, 'c4_per_node': 45.2, 'seconds': 91}
+VA|3.0|Z3: {'components': 1, 'largest': 1000, 'diameter': 13, 'H': 2.911908369209045, 'S': 2.244768916408235, 'dimension': 2.57833864280864, 'c4_per_node': 43.172, 'seconds': 99}
+VA|5.0|random: {'components': 1, 'largest': 1000, 'diameter': 13, 'H': 3.3519211867303818, 'S': 2.28316516286885, 'dimension': 2.817543174799616, 'c4_per_node': 44.796, 'seconds': 70}
+VA|5.0|Z3: {'components': 1, 'largest': 1000, 'diameter': 12, 'H': 3.2151095787110475, 'S': 2.6122632547515092, 'dimension': 2.913686416731278, 'c4_per_node': 44.808, 'seconds': 96}
+VA|8.0|random: {'components': 2, 'largest': 988, 'diameter': 12, 'H': 3.2542393901701434, 'S': 2.426403016230892, 'dimension': 2.8403212032005176, 'c4_per_node': 44.628, 'seconds': 72}
+VA|8.0|Z3: {'components': 1, 'largest': 1000, 'diameter': 13, 'H': 3.3441772858267202, 'S': 2.5369027978992453, 'dimension': 2.940540041862983, 'c4_per_node': 43.484, 'seconds': 104}
+VA|12.0|random: {'components': 1, 'largest': 1000, 'diameter': 13, 'H': 3.37548015479562, 'S': 2.106397116625971, 'dimension': 2.7409386357107954, 'c4_per_node': 44.312, 'seconds': 76}
+VA|12.0|Z3: {'components': 1, 'largest': 1000, 'diameter': 12, 'H': 3.0016806157123064, 'S': 2.1453301636693527, 'dimension': 2.5735053896908298, 'c4_per_node': 43.956, 'seconds': 105}
+VERDICT: {
+ "judgements": {
+  "VA|0.0": {
+   "defined": false,
+   "c4_history_independent": false,
+   "stable_geometry": false
+  },
+  "VA|0.05": {
+   "defined": false,
+   "c4_history_independent": true,
+   "stable_geometry": false
+  },
+  "VA|0.15": {
+   "defined": false,
+   "c4_history_independent": false,
+   "stable_geometry": false
+  },
+  "VA|0.3": {
+   "defined": false,
+   "c4_history_independent": false,
+   "stable_geometry": false
+  },
+  "VA|0.6": {
+   "defined": false,
+   "c4_history_independent": true,
+   "stable_geometry": false
+  },
+  "VA|1.2": {
+   "defined": false,
+   "c4_history_independent": false,
+   "stable_geometry": false
+  },
+  "VB|0.0": {
+   "defined": false,
+   "c4_history_independent": true,
+   "stable_geometry": false
+  },
+  "VB|0.05": {
+   "defined": false,
+   "c4_history_independent": false,
+   "stable_geometry": false
+  },
+  "VB|0.15": {
+   "defined": false,
+   "c4_history_independent": false,
+   "stable_geometry": false
+  },
+  "VB|0.3": {
+   "defined": false,
+   "c4_history_independent": false,
+   "stable_geometry": false
+  },
+  "VB|0.6": {
+   "defined": false,
+   "c4_history_independent": true,
+   "stable_geometry": false
+  },
+  "VB|1.2": {
+   "defined": false,
+   "c4_history_independent": false,
+   "stable_geometry": false
+  },
+  "VA|2.0": {
+   "defined": false,
+   "c4_history_independent": true,
+   "stable_geometry": false
+  },
+  "VA|3.0": {
+   "defined": true,
+   "c4_history_independent": true,
+   "dim_history_independent": true,
+   "manifold_like": false,
+   "stable_geometry": false,
+   "dimension": 2.650754121600852
+  },
+  "VA|5.0": {
+   "defined": true,
+   "c4_history_independent": true,
+   "dim_history_independent": true,
+   "manifold_like": false,
+   "stable_geometry": false,
+   "dimension": 2.865614795765447
+  },
+  "VA|8.0": {
+   "defined": true,
+   "c4_history_independent": true,
+   "dim_history_independent": true,
+   "manifold_like": false,
+   "stable_geometry": false,
+   "dimension": 2.89043062253175
+  },
+  "VA|12.0": {
+   "defined": true,
+   "c4_history_independent": true,
+   "dim_history_independent": true,
+   "manifold_like": false,
+   "stable_geometry": false,
+   "dimension": 2.657222012700813
+  }
+ },
+ "stable_points": [],
+ "VA_selects_dimension": false,
+ "VA_selected_value": null
+}

@@ -25,6 +25,8 @@
 | Phase 11 | 예외 조르당 대수 J₃(O)의 차원 판독 | 대조군 통과 (f₄ 수치 재현). 판독 6개 중 합의 없음 → **차원 미결정** · `results/phase11_report.md` |
 | Phase 12 | 퍼지 스펙트럼 범위 확장 (무게 블록법, N ≤ 324) | 예측 1건 실패. su(3)의 "≈ 4"는 표현의 실수/복소 선택에 의존. 결론 유지 · `results/phase12_report.md` |
 | Phase 13 | 에너지 원리 (graphity형) | 바닥상태는 K₆,₆ / Q₆ 덩어리(유한). 담금질의 "3"은 출발 조건의 기억 · `results/phase13_report.md` |
+| Phase 14 | 안정성 원리 (이력 무관 + 다양체다움) | 이력 무관한 응축 상은 있으나 추정기 불일치(3.3 대 2.3) → 차원 미결정 · `results/phase14_report.md` |
+| Phase 15 | 얽힘 기하의 상대론적 행동 (인과 원뿔, 중력 응답) | ✗ 사전 기준 실패. 중력형 응답의 증거 없음 (갭 있는 모형) · `results/phase15_report.md` |
 
 **연구 요약:** [`docs/RESEARCH_SUMMARY.md`](docs/RESEARCH_SUMMARY.md)
 
@@ -57,6 +59,7 @@ algebra_search/
   albert.py     J₃(K) 조르당 곱 텐서, 조르당 차수
   fuzzy_blocks.py 퍼지 라플라시안의 정확한 무게 블록 대각화
   graphity.py   차수 보존 이중 간선 교환 담금질, 4-사이클 점진 계산
+  emergent_gravity.py 얽힘 가중 그래프, 국소 퀜치, 결손각
 run_phase*.py   각 Phase 실행 + 사전 기준 판정 → results/phase*_results.json
 tests/          pytest
 research_notes/ 선행연구 원노트
@@ -79,6 +82,8 @@ python run_phase10.py  # 벌 수 원리
 python run_phase11.py  # J₃(O) 판독
 python run_phase12.py  # 퍼지 범위 확장 (f₄ 단계가 약 30분)
 python run_phase13.py; python run_phase13_v2.py  # 에너지 원리
+python run_phase14.py  # 안정성 원리 (약 1시간, 중간 저장)
+python run_phase15.py  # 인과 원뿔과 중력 응답
 ```
 
 필요 패키지: Python 3.11, `pip install -r requirements.txt` (numpy, scipy, sympy, torch CPU, networkx, pytest).

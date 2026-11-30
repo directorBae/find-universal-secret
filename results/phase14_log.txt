@@ -1,0 +1,91 @@
+VA|0.0|random: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.316, 'seconds': 46}
+VA|0.0|Z3: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.352, 'seconds': 45}
+VA|0.05|random: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.308, 'seconds': 46}
+VA|0.05|Z3: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.296, 'seconds': 44}
+VA|0.15|random: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.28, 'seconds': 48}
+VA|0.15|Z3: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.352, 'seconds': 48}
+VA|0.3|random: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.344, 'seconds': 46}
+VA|0.3|Z3: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.472, 'seconds': 47}
+VA|0.6|random: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.508, 'seconds': 46}
+VA|0.6|Z3: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.516, 'seconds': 49}
+VA|1.2|random: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 1.02, 'seconds': 55}
+VA|1.2|Z3: {'components': 1, 'largest': 1000, 'diameter': 8, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 4.188, 'seconds': 62}
+VB|0.0|random: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.236, 'seconds': 47}
+VB|0.0|Z3: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.252, 'seconds': 47}
+VB|0.05|random: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.268, 'seconds': 47}
+VB|0.05|Z3: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.368, 'seconds': 51}
+VB|0.15|random: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.296, 'seconds': 46}
+VB|0.15|Z3: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.34, 'seconds': 42}
+VB|0.3|random: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.34, 'seconds': 42}
+VB|0.3|Z3: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.44, 'seconds': 43}
+VB|0.6|random: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.472, 'seconds': 43}
+VB|0.6|Z3: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.448, 'seconds': 43}
+VB|1.2|random: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.896, 'seconds': 45}
+VB|1.2|Z3: {'components': 1, 'largest': 1000, 'diameter': 6, 'dimension': None, 'note': 'undefined (small or low-diameter component)', 'c4_per_node': 0.772, 'seconds': 47}
+VERDICT: {
+ "judgements": {
+  "VA|0.0": {
+   "defined": false,
+   "c4_history_independent": false,
+   "stable_geometry": false
+  },
+  "VA|0.05": {
+   "defined": false,
+   "c4_history_independent": true,
+   "stable_geometry": false
+  },
+  "VA|0.15": {
+   "defined": false,
+   "c4_history_independent": false,
+   "stable_geometry": false
+  },
+  "VA|0.3": {
+   "defined": false,
+   "c4_history_independent": false,
+   "stable_geometry": false
+  },
+  "VA|0.6": {
+   "defined": false,
+   "c4_history_independent": true,
+   "stable_geometry": false
+  },
+  "VA|1.2": {
+   "defined": false,
+   "c4_history_independent": false,
+   "stable_geometry": false
+  },
+  "VB|0.0": {
+   "defined": false,
+   "c4_history_independent": true,
+   "stable_geometry": false
+  },
+  "VB|0.05": {
+   "defined": false,
+   "c4_history_independent": false,
+   "stable_geometry": false
+  },
+  "VB|0.15": {
+   "defined": false,
+   "c4_history_independent": false,
+   "stable_geometry": false
+  },
+  "VB|0.3": {
+   "defined": false,
+   "c4_history_independent": false,
+   "stable_geometry": false
+  },
+  "VB|0.6": {
+   "defined": false,
+   "c4_history_independent": true,
+   "stable_geometry": false
+  },
+  "VB|1.2": {
+   "defined": false,
+   "c4_history_independent": false,
+   "stable_geometry": false
+  }
+ },
+ "stable_points": [],
+ "VA_selects_dimension": false,
+ "VA_selected_value": null
+}
