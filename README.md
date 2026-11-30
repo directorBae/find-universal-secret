@@ -27,6 +27,7 @@
 | Phase 13 | 에너지 원리 (graphity형) | 바닥상태는 K₆,₆ / Q₆ 덩어리(유한). 담금질의 "3"은 출발 조건의 기억 · `results/phase13_report.md` |
 | Phase 14 | 안정성 원리 (이력 무관 + 다양체다움) | 이력 무관한 응축 상은 있으나 추정기 불일치(3.3 대 2.3) → 차원 미결정 · `results/phase14_report.md` |
 | Phase 15 | 얽힘 기하의 상대론적 행동 (인과 원뿔, 중력 응답) | ✗ 사전 기준 실패. 중력형 응답의 증거 없음 (갭 있는 모형) · `results/phase15_report.md` |
+| Phase 16 | 얽힘의 제1법칙 (임계 사슬의 국소 모듈러 해밀토니안) | ✅ 재설계 후 통과: 임계 0.995, 갭 있으면 깨짐 (1차 설계는 실패) · `results/phase16_report.md` |
 
 **연구 요약:** [`docs/RESEARCH_SUMMARY.md`](docs/RESEARCH_SUMMARY.md)
 
@@ -84,6 +85,7 @@ python run_phase12.py  # 퍼지 범위 확장 (f₄ 단계가 약 30분)
 python run_phase13.py; python run_phase13_v2.py  # 에너지 원리
 python run_phase14.py  # 안정성 원리 (약 1시간, 중간 저장)
 python run_phase15.py  # 인과 원뿔과 중력 응답
+python run_phase16.py  # 얽힘의 제1법칙
 ```
 
 필요 패키지: Python 3.11, `pip install -r requirements.txt` (numpy, scipy, sympy, torch CPU, networkx, pytest).
